@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPA CALCULATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <table>
+            <tr>
+                <th>Course</th>
+                <th>Units</th>
+                <th>Score</th>
+                <th>Grade</th>
+            </tr>
+            <tr>
+                <td><input type="text" pattern="[A-za-z0-9]+"></td>
+                <td><input type="number" class="unit" id="unit1" min="0" max="6"></td>
+                <td><input type="number" id="score1" class="score" min="0" max="100"></td>
+                <td class="gradeDisplay"></td>
+            </tr>
+            <tr>
+                <td><input type="text" pattern="[A-za-z0-9]+"></td>
+                <td><input type="number" class="unit" id="unit2" min="0" max="6"></td>
+                <td><input type="number" id="score2" class="score" min="0" max="100"></td>
+                <td class="gradeDisplay"></td>
+            </tr>
+            <tr>
+                <td><input type="text" pattern="[A-za-z0-9]+"></td>
+                <td><input type="number" class="unit" id="unit3" min="0" max="6"></td>
+                <td><input type="number" id="score3" class="score"  min="0" max="100"></td>
+                <td class="gradeDisplay"></td>
+            </tr>
+            <tr>
+                <td><input type="text" pattern="[A-za-z0-9]+"></td>
+                <td><input type="number" class="unit" id="unit4" min="0" max="6"></td>
+                <td><input type="number" id="score4" class="score" min="0" max="100"></td>
+                <td class="gradeDisplay"></td>
+            </tr>
+            <tr>
+                <td><input type="text" pattern="[A-za-z0-9]+"></td>
+                <td><input type="number" class="unit" id="unit5" min="0" max="6"></td>
+        <td><input type="number" id="score5" class="score" min="0" max="100"></td>
+                <td class="gradeDisplay"></td>
+            </tr>
+            <tr>
+                <td><input type="text" pattern="[A-za-z0-9]+"></td>
+                <td><input type="number" class="unit" id="unit6" min="0" max="6"></td>
+                <td><input type="number" id="score6" class="score" min="0" max="100"></td>
+                <td class="gradeDisplay"></td>
+            </tr>
+
+                <td>Total</td>
+                <td id="totalUnits"></td>
+                <td id="totalScores"></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button id="btn">Calculate GPA</button></td>
+                <td colspan="2">
+                    <h3 id="gpaDisplay"></h3>
+                </td>
+        </table>
+    </div>
+
+
+</body>
+<script src="script.js"></script>
+</html>
